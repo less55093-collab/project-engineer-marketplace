@@ -188,3 +188,14 @@ This updates:
 
 - `.claude-tmp/` is hook runtime scratch data, do not commit
 - No `LICENSE` file yet — add one before public release
+
+---
+
+## Related Tutorials | 配套教程
+
+更多关于 Claude Code 环境配置、Skill / MCP 插件机制与 AI 编程协作的免费实战手记，见 **[石头星球（Stone Planet）](https://yf-mail.com/planet/)**：
+
+- [Claude Code 安装配置教程：Windows、Mac 一步步装好](https://yf-mail.com/planet/a/claudecode/)
+- [什么是 Skill，什么是 MCP](https://yf-mail.com/planet/a/skill/)
+- [怎么用 AI 做项目：每一步都问它](https://yf-mail.com/planet/a/askai/)
+- [CC Switch 使用教程：下载、切换和不生效怎么办](https://yf-mail.com/planet/a/ccswitch/)
